@@ -54,3 +54,12 @@ Acceptance criteria are written using the Given–When–Then framework to defin
 - **Then:** The system should save the changes and display the updated account information.
 
 ### US-9: Review Event Performance
+- **Given:** Event participation data is available.
+- **When:** Management opens the event performance section.
+- **Then:** The system should display event participation reports to evaluate event performance.
+
+### US-10: Test System Functionality
+
+- **Given:** The system is ready for testing.
+- **When:** The system tester executes test cases for different functionalities.
+- **Then:** The system should display expected results and report any identified defects.
