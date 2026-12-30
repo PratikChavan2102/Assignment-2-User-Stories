@@ -27,6 +27,7 @@ flowchart LR
     D --> E["Done"]
 ```
 
+
 ## Conclusion
 
 The Agile Board helps the team organize, track, and monitor the progress of all 10 user stories throughout the development process.
