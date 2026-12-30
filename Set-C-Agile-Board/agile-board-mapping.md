@@ -19,7 +19,6 @@ All 10 user stories are initially placed in the Backlog column.
 
 ## Agile Workflow
 
-The Agile Board follows a step-by-step workflow. User stories move from Backlog to To Do, In Progress, Review, and finally Done.
 
 ```mermaid
 flowchart LR
