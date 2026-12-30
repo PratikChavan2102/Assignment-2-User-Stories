@@ -9,16 +9,17 @@ Student Activity Management System
 
 All 10 user stories are initially placed in the Backlog column.
 
-| **Board Status** | **User Stories** |
-| ---------------- | ---------------- |
-| Backlog          | US-1 to US-10    |
-| To Do            | —                |
-| In Progress      | —                |
-| Review           | —                |
-| Done             | —                |
+| Board Status | User Stories |
+|---|---|
+| Backlog | US-1 to US-10 |
+| To Do | — |
+| In Progress | — |
+| Review | — |
+| Done | — |
 
 ## Agile Workflow
 
+The Agile Board follows a step-by-step workflow. User stories move from Backlog to To Do, In Progress, Review, and finally Done.
 
 ```mermaid
 flowchart LR
